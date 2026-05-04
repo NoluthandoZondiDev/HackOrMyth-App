@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 🌌 Score Screen Layout - HackOrMyth by Noluthando Zondi 💜 -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/deep_space">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <!-- 🎉 Confetti emoji decoration to celebrate -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎉 ✨ 🌌 ✨ 🎉"
+            android:textSize="24sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- 🏆 Game Over Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/score_title"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="@color/neon_pink"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- ⭐ Star Rating lets see hoe good you are at this game -->
+        <TextView
+            android:id="@+id/tvStars"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⭐⭐⭐"
+            android:textSize="40sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- 👑 Score Title (Galaxy Queen etc) -->
+        <TextView
+            android:id="@+id/tvScoreTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Galaxy Queen 👑"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/galaxy_purple"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- 🌌 Score number -->
+        <TextView
+            android:id="@+id/tvScoreNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="15 / 15"
+            android:textSize="48sp"
+            android:textStyle="bold"
+            android:textColor="@color/stardust"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- 💬 Score message -->
+        <TextView
+            android:id="@+id/tvScoreMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="You crushed it!"
+            android:textSize="16sp"
+            android:textColor="@color/soft_purple"
+            android:gravity="center"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- 🌌 Review Button -->
+        <Button
+            android:id="@+id/btnReview"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="@string/btn_review"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/galaxy_purple"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- 🚀 Play Again Button -->
+        <Button
+            android:id="@+id/btnPlayAgain"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="@string/btn_play_again"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/cosmic_blue"/>
+
+    </LinearLayout>
+</ScrollView>

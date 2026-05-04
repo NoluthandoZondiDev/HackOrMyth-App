@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 🌌 HackOrMyth Galaxy Theme 💜 -->
+    <style name="Base.Theme.HackOrMyth" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/deep_space</item>
+        <item name="colorPrimaryVariant">@color/violet_mid</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/neon_pink</item>
+        <item name="android:windowBackground">@color/deep_space</item>
+        <item name="android:statusBarColor">@color/deep_space</item>
+    </style>
+
+    <style name="Theme.HackOrMyth" parent="Base.Theme.HackOrMyth" />
+</resources>

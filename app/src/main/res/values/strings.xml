@@ -1,0 +1,14 @@
+<resources>
+    <!-- 🌌 App strings for HackOrMyth 💜 -->
+    <string name="app_name">HackOrMyth ⚡</string>
+    <string name="welcome_title">⚡ HackOrMyth</string>
+    <string name="welcome_subtitle">Can you tell a real Life Hack from an Urban Myth? 🌌</string>
+    <string name="creator">Created by Noluthando Zondi 💜</string>
+    <string name="btn_start">START GAME 🚀</string>
+    <string name="btn_hack">✅ HACK!</string>
+    <string name="btn_myth">❌ MYTH!</string>
+    <string name="btn_next">NEXT ⚡</string>
+    <string name="btn_review">REVIEW ANSWERS 🌌</string>
+    <string name="btn_play_again">PLAY AGAIN 🚀</string>
+    <string name="score_title">GAME OVER! 🌌</string>
+</resources>

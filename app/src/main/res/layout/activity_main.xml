@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 🌌 Welcome Screen Layout - HackOrMyth by Noluthando Zondi 🩷💜 -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/deep_space">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <!-- ⭐ This is for the Stars at top bestie -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✨ ⭐ ✨"
+            android:textSize="24sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- 🌌 App Title with a glow just nice and bright to make it look fun -->
+        <TextView
+            android:id="@+id/tvWelcomeTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚡ HackOrMyth"
+            android:textSize="42sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:letterSpacing="0.1"
+            android:shadowColor="@color/neon_pink"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="20"
+            android:textColor="@color/neon_pink"
+            android:layout_marginBottom="12dp"
+            android:gravity="center"/>
+
+        <!-- 💜 Here is the Subtitle cause its needed bestie -->
+        <TextView
+            android:id="@+id/tvWelcomeSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Can you tell a real Life Hack from an Urban Myth? 🌌"
+            android:textSize="16sp"
+            android:textColor="@color/soft_purple"
+            android:gravity="center"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- 🌌 Here bestie it's a Welcome Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            app:cardBackgroundColor="@color/card_bg"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🎮 How To Play"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/galaxy_purple"
+                    android:layout_marginBottom="12dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⚡ You will be shown 15 statements about everyday life hacks.\n\n🌌 Decide if each one is a real HACK or just an urban MYTH!\n\n💜 Get as many right as you can to become the Galaxy Queen! 👑"
+                    android:textSize="15sp"
+                    android:textColor="@color/stardust"
+                    android:lineSpacingExtra="4dp"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- 🚀 Start Button -->
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="START GAME 🚀"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/galaxy_purple"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- 💜 Creator name which is me Noluthando , you have to know that -->
+        <TextView
+            android:id="@+id/tvCreator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Created by Noluthando Zondi 💜"
+            android:textSize="13sp"
+            android:textColor="@color/soft_purple"/>
+
+        <!-- ✨ Twinkling stars bottom decoration just to make it fun and cutes -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✦ ✨ ✦ ✨ ✦"
+            android:textSize="14sp"
+            android:textColor="#44A78BFA"
+            android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+</ScrollView>

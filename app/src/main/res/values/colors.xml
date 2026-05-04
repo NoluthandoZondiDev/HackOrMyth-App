@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 🌌 Galaxy Queen Colour Palette by Noluthando Zondi 🩷💜 -->
+    <color name="deep_space">#0D0221</color>
+    <color name="galaxy_purple">#7C3AED</color>
+    <color name="neon_pink">#E879F9</color>
+    <color name="cosmic_blue">#3B82F6</color>
+    <color name="stardust">#F0E6FF</color>
+    <color name="violet_mid">#1E1144</color>
+    <color name="soft_purple">#A78BFA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="card_bg">#1A0533</color>
+</resources>

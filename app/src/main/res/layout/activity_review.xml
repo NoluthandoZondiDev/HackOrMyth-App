@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 🌌 Review Screen Layout - HackOrMyth by Noluthando Zondi 💜 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/deep_space"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- 🌌 Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🌌 Answer Review"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/neon_pink"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- 📋 Scrollable list of answers for you to see which is Hack or Myth -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/layoutReviewList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </ScrollView>
+
+    <!-- 🔙 Back Button -->
+    <Button
+        android:id="@+id/btnBackToScore"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="⬅ BACK TO SCORE"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/galaxy_purple"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>
