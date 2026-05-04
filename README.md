@@ -46,7 +46,9 @@ Life hacks and internet rumours are everywhere! Users often struggle to distingu
 ## 📺 Video Demonstration
 
 🎬 **Watch the full app demo here:**
-> 📌 Add your YouTube link here after recording!
+[![HackOrMyth Demo](https://img.shields.io/badge/YouTube-Watch_Demo-red?style=for-the-badge&logo=youtube)](https://youtu.be/TCw14YfaboQ)
+
+> 📺 https://youtu.be/TCw14YfaboQ
 
 ---
 
