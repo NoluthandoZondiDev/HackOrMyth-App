@@ -53,16 +53,20 @@ Life hacks and internet rumours are everywhere! Users often struggle to distingu
 ## 📸 App Screenshots
 
 ### 🌌 Welcome Screen
-> Add screenshot here
+<img width="593" height="1070" alt="Welcome Screen" src="https://github.com/user-attachments/assets/b85a4e51-6cc4-4f9d-a443-b52792a3f134" />
+
 
 ### ⚡ Flashcard Screen
-> Add screenshot here
+<img width="570" height="988" alt="Flashcard Screen" src="https://github.com/user-attachments/assets/86eb01bd-3a6b-43b1-95d2-c244575ce043" />
+
 
 ### 🏆 Score Screen
-> Add screenshot here
+<img width="600" height="1024" alt="Score Screen" src="https://github.com/user-attachments/assets/121eba8a-8aa8-4b47-9b96-917a1e7601c9" />
+
 
 ### 📋 Review Screen
-> Add screenshot here
+<img width="611" height="1080" alt="Review Screen" src="https://github.com/user-attachments/assets/3e3b5cb2-95ce-453b-94fd-96eccd5daaa8" />
+
 
 ---
 
